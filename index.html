@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D&D Simple Adventure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>Dungeon Quest</h1>
+        
+        <div id="stats">
+            <p>HP: <span id="hp">20</span> | Gold: <span id="gold">0</span></p>
+        </div>
+
+        <div id="text-console">
+            <p id="message">Selamat datang, Petualang! Kamu berdiri di depan pintu masuk gua yang gelap. Apa yang akan kamu lakukan?</p>
+        </div>
+
+        <div id="controls">
+            <button onclick="explore()">Jelajahi Gua</button>
+            <button onclick="rest()">Istirahat (Biaya 10 Gold)</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
